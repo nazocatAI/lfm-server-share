@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "polystrata": {
+      "label": "LFM2.5-24B",
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "PolyStrata",
+      "options": {
+        "baseURL": "http://192.168.0.18:8080/v1",
+        "apiKey": "<ここに本人から受け取ったAPIキー>"
+      },
+      "models": {
+        "lfm2.5-24b-a2b-ud-q3_k_xl": {
+          "name": "LFM2.5-24B-A2B-Abliterated (MoE 51tok/s)",
+          "limit": {
+            "context": 196608,
+            "output": 16384
+          },
+          "options": {
+            "headerTimeout": false,
+            "timeout": false,
+            "chunkTimeout": 600000
+          }
+        }
+      }
+    }
+  },
+  "model": "polystrata/lfm2.5-24b-a2b-ud-q3_k_xl"
+}
